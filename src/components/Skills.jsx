@@ -62,7 +62,7 @@ const Skills = () => {
             <div>
               <h3 className="text-xl font-semibold text-gray-700 dark:text-gray-200 mb-3">Tools</h3>
               <div className="flex flex-wrap gap-3">
-                {['Git/GitHub', 'VS Code', 'Terminal'].map((tool) => (
+                {['Git/GitHub', 'Postman', 'VS Code', 'Terminal'].map((tool) => (
                   <span
                     key={tool}
                     className="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-white px-4 py-2 rounded-lg shadow-md"

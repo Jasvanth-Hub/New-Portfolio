@@ -9,7 +9,7 @@ const CodingPlatforms = () => {
     },
     {
       name: 'CodeChef',
-      logo: 'https://upload.wikimedia.org/wikipedia/en/7/7b/Codechef%28new%29_logo.svg',
+      logo: 'https://upload.wikimedia.org/wikipedia/commons/9/9f/CodeChef_Logo.png',
       link: 'https://www.codechef.com/users/jasvanth',
     },
     {

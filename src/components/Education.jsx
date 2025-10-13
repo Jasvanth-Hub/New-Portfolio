@@ -3,11 +3,11 @@ import { motion } from 'framer-motion';
 const Education = () => {
   const educationData = [
     {
-      degree: 'Bachelor of Technology in Computer Science Engineering',
+      degree: 'Bachelor of Technology in Computer Science & Engineering',
       location: 'Hyderabad, IN',
       institution: 'Narsimha Reddy Engineering College',
-      grade: 'CGPA: 9.0',
-      year: '2021 – Expected: 2025',
+      grade: 'CGPA: 8.4',
+      year: '2021 – 2025',
     },
     {
       degree: '12th Grade (Science - MPC)',
