@@ -24,7 +24,7 @@ const CodingPlatforms = () => {
     },
     {
       name: 'Coding Ninjas',
-      logo: 'https://www.svgrepo.com/show/330198/codingninjas.svg',
+      logo: 'https://upload.wikimedia.org/wikipedia/commons/4/46/Updated_Logo_RGB-02.png',
       link: 'https://www.naukri.com/code360/profile/Jasvanth_Aa',
     },
   ];

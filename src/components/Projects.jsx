@@ -64,6 +64,14 @@ const projectsData = [
     githubLink: 'https://github.com/Jasvanth-Hub/Weather-App',
   },
   {
+    title: 'Interactive Quiz Platform',
+    description: 'Interactive & responsive Quiz Platform with local storage. Users can track their performance, and review their past attempts.',
+    imageUrl: '/images/InteractiveQuizPlatform.png',
+    techStack: ['HTML',  'CSS','Vite+React','JavaScript'],
+    liveLink: 'https://interactive-quiz-platform-ten.vercel.app/',
+    githubLink: 'https://github.com/Jasvanth-Hub/Interactive-Quiz-Platform',
+  },
+  {
     title: 'Simple Calculator',
     description: 'A basic web calculator that performs arithmetic operations with clear, delete options and can handle every undefined conditions.',
     imageUrl: '/images/calculator.png',
